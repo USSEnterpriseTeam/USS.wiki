@@ -1,5 +1,6 @@
 #Generate
 [[Home|Home]]
+
 Le _Generate_ permet d'initialiser un tableau grâce à une fonction.
 Cette fonction doit prendre en paramètre l'index de la case à traiter.
 
