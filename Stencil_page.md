@@ -1,4 +1,5 @@
 #Stencil
+[[Home|Home]]
 
 Le squelette de _Stencil_ applique un stencil une dimension sur un tableau. Le stencil en question est un rayon à passer en entrée de la fonction. Les cases de début de tableau seront traités avec les cases de fin de tableau et réciproquement.
 
