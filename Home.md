@@ -7,8 +7,8 @@ open Skeleton
 ```
 
 - [[Map|Map-page]]
-- Generate
-- Reduce
-- Sort
-- Stencil
+- [[Generate|Generate_page]]
+- [[Reduce|Reduce_page]]
+- [[Sort|Sort_page]]
+- [[Stencil|Stencil_page]]
 
