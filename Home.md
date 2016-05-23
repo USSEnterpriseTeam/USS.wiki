@@ -6,7 +6,7 @@ Pour utiliser les squelettes il faut ouvrir le module.
 open Skeleton
 ```
 
-- [[Map|Map-page]]
+- [[Map|Map_page]]
 - [[Generate|Generate_page]]
 - [[Reduce|Reduce_page]]
 - [[Sort|Sort_page]]
