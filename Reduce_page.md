@@ -1,4 +1,6 @@
 #Reduce
+[[Home|Home]]
+
 
 Le _Reduce_ permet de contracter un tableau en une seule case à partir d'une fonction s'appliquant sur deux cases.
 
