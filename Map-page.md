@@ -11,3 +11,4 @@ done;;
 
 let res = map (kern a -> a +. 1.f) tab;; 
 ```
+Le tableau _res_ va ainsi contenir le même résultat que le tableau _tab + 1_.
