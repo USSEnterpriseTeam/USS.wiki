@@ -1,4 +1,5 @@
 # Map
+[[Home|Home]]
 
 Le map est un squelette permettant d'appliquer une fonction à chaque cases d'un tableau.
 Le code permettant de l'utiliser est le suivant.
