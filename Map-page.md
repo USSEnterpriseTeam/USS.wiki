@@ -4,9 +4,7 @@ Le map est un squelette permettant d'appliquer une fonction à chaque cases d'un
 Le code permettant de l'utiliser est le suivant.
 
 ` let tab = Vector.create Vector.float32 100;;
-
 for i = 0 to Vector.length a - 1 do
-
       Spoc.Mem.set a i i 
 done;; `
 
